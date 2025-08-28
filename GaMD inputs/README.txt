@@ -1,1 +1,1 @@
-
+This directory consists of representative scripts used for the Gaussian Accelerated MD simulations. The total number of steps indicated by "nstlim" could be placeholder in some of the cases. The detailed discussion on the values used is given in the methods section of the main manuscript. The GaMD_equil.in is the initial equilibration input. GaMD_prod.in was used for the subsequent extensions. igamd=1 ensures proper restart of the GaMD simulations. To extend GaMD production, change irest = 1
