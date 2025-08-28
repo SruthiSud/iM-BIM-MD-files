@@ -1,0 +1,7 @@
+minimise
+ &cntrl
+  imin=1,maxcyc=10000,ncyc=10000,
+  cut=10.0,ntb=1,
+  ntc=2,ntf=2,
+  ntpr=1000,
+ /
