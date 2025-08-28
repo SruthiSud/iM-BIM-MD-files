@@ -1,1 +1,1 @@
-
+This directory consists of representative scripts used for the classical MD simulations. The total number of steps indicated by "nstlim" could be placeholder in some of the cases. The detailed discussion on the values used is given in the methods section of the main manuscript.
